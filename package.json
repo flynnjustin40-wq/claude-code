@@ -1,0 +1,13 @@
+{
+  "name": "@flynnjustin40-wq/claude-code",
+  "version": "1.0.0",
+  "description": "Claude Code package",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flynnjustin40-wq/claude-code.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
